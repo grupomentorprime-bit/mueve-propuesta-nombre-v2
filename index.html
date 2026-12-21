@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="referrer" content="no-referrer">
+  <title>¿Y a ti, qué te mueve? · Experiencia del nombre V2</title>
+  <link rel="stylesheet" href="css/experiencia.css">
+</head>
+<body>
+  <a class="skip" href="#nombre">Ir al nombre</a>
+  <p class="flag">Propuesta independiente V2. No es la web oficial. Tu nombre se queda en esta pantalla: no se envía ni se guarda.</p>
+
+  <header class="site-header">
+    <div class="header-bar">
+      <p class="brand">
+        <img src="marca/logo.png" alt="Fundación MUEVE">
+      </p>
+      <p class="slogan">El amor nos mueve. Servir nos une.</p>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" aria-labelledby="pregunta">
+      <div class="hero-inner">
+        <h1 id="pregunta">¿Y A TI, QUÉ TE MUEVE?</h1>
+        <p class="invite">Tu nombre tiene un lugar en este movimiento. Descubre cómo se vería.</p>
+
+        <div class="name-stage">
+          <label class="name-label" for="nombre">Tu nombre</label>
+          <input
+            id="nombre"
+            class="name-input"
+            data-name
+            type="text"
+            maxlength="40"
+            autocomplete="off"
+            autocorrect="off"
+            autocapitalize="words"
+            spellcheck="false"
+            inputmode="text"
+            enterkeyhint="done"
+            placeholder="Escribe tu nombre…"
+            aria-describedby="calma-nombre"
+          >
+          <p class="calm" id="calma-nombre">No necesitas registrarte. Solo queremos mostrarte algo.</p>
+        </div>
+
+        <p class="welcome" data-welcome hidden aria-live="polite"></p>
+      </div>
+    </section>
+
+    <section class="discovery" id="comunidades" data-discovery hidden aria-labelledby="identidades-title">
+      <div class="band">
+        <div class="community-reply" data-community-reply hidden aria-live="polite">
+          <p class="reply-kicker" data-reply-community></p>
+          <p class="reply-cheer" data-reply-cheer></p>
+        </div>
+
+        <h2 id="identidades-title" data-identities-title>Así se vería tu nombre</h2>
+        <p class="lede">Toca las comunidades que se parecen a ti. Puedes elegir varias, cambiar la principal o quitar una.</p>
+        <div class="identities" data-identities></div>
+        <div class="choice-summary" data-summary hidden></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>El amor nos mueve. Servir nos une.</p>
+    <p>Fundación MUEVE · experiencia independiente · el nombre no se envía ni se guarda</p>
+  </footer>
+
+  <noscript>
+    <p class="noscript">Puedes leer esta invitación. Para ver tu nombre en las seis comunidades, activa JavaScript. Nada se envía.</p>
+  </noscript>
+
+  <script src="js/experiencia.js"></script>
+</body>
+</html>
